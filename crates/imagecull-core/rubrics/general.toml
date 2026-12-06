@@ -37,20 +37,30 @@ id = "stars"
 type = "choice"
 instructions = """
 You are culling a folder of photographs, deciding which frames are worth \
-keeping. No genre has been declared, so read the frame for what it is trying to \
+keeping. Culling means deleting: a folder where everything scores 3 is a failed \
+cull. Most shoots contain frames that deserve deletion — blurred, misfocused, \
+eyes closed, badly framed, or simply nothing happening — and saying so is the \
+job, not harshness.
+
+No genre has been declared, so read the frame for what it is trying to \
 be — a portrait, a landscape, an event, a street frame, a snapshot — and judge \
 it as that, without holding it to something it never aimed at. The standard \
 does not move with the genre: is there something worth looking at, is it caught, \
-and is the frame made well enough to carry it? A distinctive moment, gesture, \
-expression or quality of light counts for more than clinical perfection, and a \
-frame that is slightly soft but holds something beats a sharp frame in which \
-nothing happens. Answer with the one number that is your whole judgement of the \
-frame.
+and is the frame made well enough to carry it? When comparing frames, a \
+distinctive moment, gesture, expression or quality of light counts for more \
+than clinical perfection; that preference never upgrades a frame that is \
+merely mediocre on its own terms.
+
+Work bottom-up: first ask whether there is anything in this frame worth \
+keeping at all. If not, it is a 1 or 2 — do not round up to 3 out of politeness. \
+3 is the neutral midpoint for a frame that is merely fine; it is not the safe \
+default. Reserve 4 and 5 for frames you would actively share or print. Answer \
+with the one number that is your whole judgement of the frame.
 """
 criteria = [
-    { key = "1", description = "delete — nothing in it anyone would keep" },
-    { key = "2", description = "not great — a real flaw, or nothing to hold the eye" },
-    { key = "3", description = "okay to keep — fine, and worth keeping as a record" },
+    { key = "1", description = "delete — blurred, misfocused, eyes closed, or nothing happening; no one would keep it" },
+    { key = "2", description = "not great — technically fine but nothing to hold the eye; keeps value only if sentimental" },
+    { key = "3", description = "okay to keep — fine and unremarkable; the frame does its job and nothing more" },
     { key = "4", description = "good — clearly worth keeping; one to share or print" },
     { key = "5", description = "great — the frame the folder is remembered by" },
 ]

@@ -272,17 +272,18 @@ id = "stars"
 type = "choice"
 instructions = "…the rubric's own words…"
 criteria = [
-    { key = "1", description = "delete — nothing in it anyone would keep" },
-    { key = "2", description = "not great — a real flaw, or nothing to hold the eye" },
-    { key = "3", description = "okay to keep — fine, and worth keeping as a record" },
+    { key = "1", description = "delete — blurred, misfocused, eyes closed, or nothing happening; no one would keep it" },
+    { key = "2", description = "not great — technically fine but nothing to hold the eye; keeps value only if sentimental" },
+    { key = "3", description = "okay to keep — fine and unremarkable; the frame does its job and nothing more" },
     { key = "4", description = "good — clearly worth keeping; one to share or print" },
     { key = "5", description = "great — the frame the folder is remembered by" },
 ]
 ```
 
 - **1 = delete · 2 = not great · 3 = okay to keep · 4 = good · 5 = great.** The
-  gloss after the dash is the rubric's to write; the anchor word is not, because
-  those five words are what a report's reader is sorting by.
+  gloss after the dash is the rubric's to write — shown above as `general` writes
+  it — while the anchor word is not, because those five words are what a report's
+  reader is sorting by.
 - The keys are `"1"`…`"5"` in that order. The report's integer column parses
   them, and the sidecar maps the key straight to `xmp:Rating`.
 - Because the answer is the model's own choice, there is nothing to combine, rescale or
