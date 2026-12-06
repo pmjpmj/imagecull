@@ -23,6 +23,11 @@ many frames of one moment, so a rating's 1568 px and a comparison's 512 px are
 separate numbers with separate keys — `[score] max_edge` and `[group] max_edge`.
 _Avoid_: thumbnail, resized image, payload
 
+**Grid thumbnail**:
+A display-only rendition of a frame shown in a graphical grid. It is separate
+from the Preview sent to the model and may use a different size and format.
+_Avoid_: preview, model preview
+
 **Run**:
 One invocation over a shoot folder, from the scan to the summary: a `score` run
 rates frames, a `groups` run groups them and marks the ones it would not keep.
